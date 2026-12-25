@@ -1,8 +1,8 @@
 class AudioLock < Formula
   desc "Keep your Mac on the microphone and speaker you choose"
   homepage "https://smithshelke.github.io/audio-lock/"
-  url "https://github.com/smithshelke/audio-lock/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "ae20c51c5ecf3d921790e11f6570185c04ed51d55738e279443a7692b0916d65"
+  url "https://github.com/smithshelke/audio-lock/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "326a01161aacbca1a1373e69127d5a4e6a648f1ccb76d45f3df1552cf381a445"
   license "MIT"
 
   depends_on macos: :monterey
